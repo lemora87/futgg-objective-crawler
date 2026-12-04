@@ -1,20 +1,179 @@
 {
   "manifest": {
-    "Generated_At_KST": "2026-12-04 03:39:03",
-    "Deadline_Base_KST": "2026-12-04 02:00:00",
-    "Mission_Group_Count": 35,
-    "Objective_Row_Count": 154,
-    "New_Objective_Count": 154,
+    "Generated_At_KST": "2026-12-05 08:40:50",
+    "Deadline_Base_KST": "2026-12-05 02:00:00",
+    "Mission_Group_Count": 29,
+    "Objective_Row_Count": 110,
+    "New_Objective_Count": 110,
     "Error_Count": 2,
     "Purpose": "RAW collection only. Do not trust this file as parsed mission guide; upload it to ChatGPT/manual review for route optimization."
   },
   "missions": [
     {
       "group_id": "G001",
+      "mission_group_name": "Play 3 - EA SPORTS FC 27 Objectives",
+      "objective_type": "Campaign",
+      "url": "https://www.fut.gg/objectives/campaigns/273-play-3/",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
+      "is_new_group": "Yes",
+      "new_objective_count": 1,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Play 3",
+          "text_raw": "Play 3 matches in any FUT game mode.",
+          "reward_raw": "100 Coins / 1x 4x 85+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/273-play-3/||play 3 matches in any fut game mode.||play 3"
+        }
+      ]
+    },
+    {
+      "group_id": "G002",
+      "mission_group_name": "Ultimate Gauntlet 5 - EA SPORTS FC 27 Objectives",
+      "objective_type": "Campaign",
+      "url": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/",
+      "campaign_expires": "Expires in 7 days",
+      "campaign_deadline_kst": "12/12 02:00",
+      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 9,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Score in 14",
+          "text_raw": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 5.",
+          "reward_raw": "1x 4x 83+ Gold Players Pack / 1x 10x 78+ Gold Players Pack / 1x 4x 85+ Gold Players Pack / 4X 82+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||score at least 1 goal in 14 separate matches in the ultimate gauntlet 5.||score in 14"
+        },
+        {
+          "order": 2,
+          "name_raw": "Score in 10",
+          "text_raw": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 5.",
+          "reward_raw": "4X 82+ Gold Players Pack / 4X 84+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||score at least 1 goal in 10 separate matches in the ultimate gauntlet 5.||score in 10"
+        },
+        {
+          "order": 3,
+          "name_raw": "Double Perfect",
+          "text_raw": "Win all 3 matches in a single Ultimate Gauntlet 5 round, twice.",
+          "reward_raw": "4X 82+ Gold Players Pack / 4X 84+ Gold Players Pack / 4X 83+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||win all 3 matches in a single ultimate gauntlet 5 round, twice.||double perfect"
+        },
+        {
+          "order": 4,
+          "name_raw": "Perfect Round",
+          "text_raw": "Win all 3 matches in a single Ultimate Gauntlet 5 round.",
+          "reward_raw": "4X 84+ Gold Players Pack / 4X 83+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||win all 3 matches in a single ultimate gauntlet 5 round.||perfect round"
+        },
+        {
+          "order": 5,
+          "name_raw": "A Pair of Doubles",
+          "text_raw": "Win at least 2 matches in a single Ultimate Gauntlet 5 round, twice.",
+          "reward_raw": "4X 83+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||win at least 2 matches in a single ultimate gauntlet 5 round, twice.||a pair of doubles"
+        },
+        {
+          "order": 6,
+          "name_raw": "Doubles",
+          "text_raw": "Win at least 2 matches in a single Ultimate Gauntlet 5 round.",
+          "reward_raw": "",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||win at least 2 matches in a single ultimate gauntlet 5 round.||doubles"
+        },
+        {
+          "order": 7,
+          "name_raw": "Win 3",
+          "text_raw": "Win 3 matches in the Ultimate Gauntlet 5.",
+          "reward_raw": "10X 78+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||win 3 matches in the ultimate gauntlet 5.||win 3"
+        },
+        {
+          "order": 8,
+          "name_raw": "Score in 4",
+          "text_raw": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 5.",
+          "reward_raw": "10X 78+ Gold Players Pack",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||score at least 1 goal in 4 separate matches in the ultimate gauntlet 5.||score in 4"
+        },
+        {
+          "order": 9,
+          "name_raw": "Score 1",
+          "text_raw": "Score 1 goal in the Ultimate Gauntlet 5.",
+          "reward_raw": "",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/||score 1 goal in the ultimate gauntlet 5.||score 1"
+        }
+      ]
+    },
+    {
+      "group_id": "G003",
+      "mission_group_name": "Ultimate Weekly Play Objective Week 4 - EA SPORTS FC 27 Objectives",
+      "objective_type": "Campaign",
+      "url": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/",
+      "campaign_expires": "Expires in 7 days",
+      "campaign_deadline_kst": "12/12 02:00",
+      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 2,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Ultimate Weekly Play Objective Week 4 - EA SPORTS FC 27 Objectives",
+          "text_raw": "Play matches in any FUT game mode to make progress in the Ultimate Weekly Play Completionist.",
+          "reward_raw": "",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/||play matches in any fut game mode to make progress in the ultimate weekly play completionist.||ultimate weekly play objective week 4 - ea sports fc 27 objectives"
+        },
+        {
+          "order": 2,
+          "name_raw": "Play 2",
+          "text_raw": "Play 2 matches in any game mode.",
+          "reward_raw": "",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/||play 2 matches in any game mode.||play 2"
+        }
+      ]
+    },
+    {
+      "group_id": "G004",
       "mission_group_name": "Daily Fixings - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/269-daily-fixings/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -63,11 +222,11 @@
       ]
     },
     {
-      "group_id": "G002",
+      "group_id": "G005",
       "mission_group_name": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -136,110 +295,11 @@
       ]
     },
     {
-      "group_id": "G003",
-      "mission_group_name": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
-      "campaign_expires": "Expires in 1 month",
-      "campaign_deadline_kst": "",
-      "campaign_deadline_iso": "",
-      "is_new_group": "Yes",
-      "new_objective_count": 1,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
-          "text_raw": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
-          "reward_raw": "4X 85+ Gold Players Pack",
-          "mode_raw": "Live Events / PL Barclaysmen Live Event",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/||earn points in the pl barclaysmen live event. the higher you rank, the better your reward will be when the objective group ends on january 14th! all rewards are untradable.||season 3 pl barclaysmen tiered objective - ea sports fc 27 objectives"
-        }
-      ]
-    },
-    {
-      "group_id": "G004",
-      "mission_group_name": "London Blues - EA SPORTS FC 27 Objectives",
-      "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
-      "campaign_expires": "Expires in 1 month",
-      "campaign_deadline_kst": "",
-      "campaign_deadline_iso": "",
-      "is_new_group": "Yes",
-      "new_objective_count": 3,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "POTY",
-          "text_raw": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England.",
-          "reward_raw": "Badge",
-          "mode_raw": "Live Events / PL Barclaysmen Live Event",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/264-london-blues/||assist at least 2 goals in the pl barclaysmen live event with a through ball using a player from england.||poty"
-        },
-        {
-          "order": 2,
-          "name_raw": "Champions",
-          "text_raw": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11.",
-          "reward_raw": "Badge",
-          "mode_raw": "Live Events / PL Barclaysmen Live Event",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/264-london-blues/||play 10 matches in the pl barclaysmen live event with min. 1 men’s chelsea player in your starting 11.||champions"
-        },
-        {
-          "order": 3,
-          "name_raw": "Golden Boot",
-          "text_raw": "Score 5 goals in the PL Barclaysmen Live Event with a player from France.",
-          "reward_raw": "Badge",
-          "mode_raw": "Live Events / PL Barclaysmen Live Event",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/264-london-blues/||score 5 goals in the pl barclaysmen live event with a player from france.||golden boot"
-        }
-      ]
-    },
-    {
-      "group_id": "G005",
-      "mission_group_name": "Welcome to Premier League Barclaysmen - EA SPORTS FC 27 Objectives",
-      "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
-      "campaign_expires": "Expires in 1 month",
-      "campaign_deadline_kst": "",
-      "campaign_deadline_iso": "",
-      "is_new_group": "Yes",
-      "new_objective_count": 2,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Play 5",
-          "text_raw": "Play 5 matches in any FUT game mode.",
-          "reward_raw": "Coin Boost / 1x 82+ Premier League Gold Player Pack / 1x Premier League Starting XI Pack / 82+ Premier League Gold Player Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/||play 5 matches in any fut game mode.||play 5"
-        },
-        {
-          "order": 2,
-          "name_raw": "Play 3",
-          "text_raw": "Play 3 matches in any FUT game mode.",
-          "reward_raw": "82+ Premier League Gold Player Pack / Coin Boost",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/||play 3 matches in any fut game mode.||play 3"
-        }
-      ]
-    },
-    {
       "group_id": "G006",
       "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -282,7 +342,7 @@
       "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -302,33 +362,109 @@
     },
     {
       "group_id": "G008",
-      "mission_group_name": "Thunderstruck Mystery Ball - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/240-thunderstruck-mystery-ball/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
+      "mission_group_name": "Welcome to Premier League Barclaysmen - EA SPORTS FC 27 Objectives",
+      "objective_type": "Seasonal",
+      "url": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
       "is_new_group": "Yes",
-      "new_objective_count": 1,
+      "new_objective_count": 2,
       "objectives": [
         {
           "order": 1,
-          "name_raw": "Score in 3",
-          "text_raw": "Score at least 1 goal in 3 separate matches in the Thunderstruck Mystery Ball Event.",
-          "reward_raw": "",
-          "mode_raw": "Thunderstruck Mystery Ball Event",
+          "name_raw": "Play 5",
+          "text_raw": "Play 5 matches in any FUT game mode.",
+          "reward_raw": "Coin Boost / 1x 82+ Premier League Gold Player Pack / 1x Premier League Starting XI Pack / 82+ Premier League Gold Player Pack",
+          "mode_raw": "",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/240-thunderstruck-mystery-ball/||score at least 1 goal in 3 separate matches in the thunderstruck mystery ball event.||score in 3"
+          "objective_key": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/||play 5 matches in any fut game mode.||play 5"
+        },
+        {
+          "order": 2,
+          "name_raw": "Play 3",
+          "text_raw": "Play 3 matches in any FUT game mode.",
+          "reward_raw": "82+ Premier League Gold Player Pack / Coin Boost",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/||play 3 matches in any fut game mode.||play 3"
         }
       ]
     },
     {
       "group_id": "G009",
+      "mission_group_name": "London Blues - EA SPORTS FC 27 Objectives",
+      "objective_type": "Seasonal",
+      "url": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
+      "is_new_group": "Yes",
+      "new_objective_count": 3,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "POTY",
+          "text_raw": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England.",
+          "reward_raw": "Badge",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/264-london-blues/||assist at least 2 goals in the pl barclaysmen live event with a through ball using a player from england.||poty"
+        },
+        {
+          "order": 2,
+          "name_raw": "Champions",
+          "text_raw": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11.",
+          "reward_raw": "Badge",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/264-london-blues/||play 10 matches in the pl barclaysmen live event with min. 1 men’s chelsea player in your starting 11.||champions"
+        },
+        {
+          "order": 3,
+          "name_raw": "Golden Boot",
+          "text_raw": "Score 5 goals in the PL Barclaysmen Live Event with a player from France.",
+          "reward_raw": "Badge",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/264-london-blues/||score 5 goals in the pl barclaysmen live event with a player from france.||golden boot"
+        }
+      ]
+    },
+    {
+      "group_id": "G010",
+      "mission_group_name": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
+      "objective_type": "Campaign",
+      "url": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
+      "is_new_group": "Yes",
+      "new_objective_count": 1,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
+          "text_raw": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
+          "reward_raw": "",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/||earn points in the pl barclaysmen live event. the higher you rank, the better your reward will be when the objective group ends on january 14th! all rewards are untradable.||season 3 pl barclaysmen tiered objective - ea sports fc 27 objectives"
+        }
+      ]
+    },
+    {
+      "group_id": "G011",
       "mission_group_name": "Premier League Barclaysmen Era Home Kit - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
-      "campaign_expires": "Expires in 28 days",
+      "campaign_expires": "Expires in 27 days",
       "campaign_deadline_kst": "1/1 02:00",
       "campaign_deadline_iso": "2027-01-01T02:00+09:00",
       "is_new_group": "Yes",
@@ -347,11 +483,11 @@
       ]
     },
     {
-      "group_id": "G010",
+      "group_id": "G012",
       "mission_group_name": "FC Pro Open Matchday 1&2 - EA SPORTS FC 27 Objectives",
       "objective_type": "FC Pro",
       "url": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/",
-      "campaign_expires": "Expires in 5 days",
+      "campaign_expires": "Expires in 4 days",
       "campaign_deadline_kst": "12/9 02:00",
       "campaign_deadline_iso": "2026-12-09T02:00+09:00",
       "is_new_group": "Yes",
@@ -400,179 +536,7 @@
       ]
     },
     {
-      "group_id": "G011",
-      "mission_group_name": "Thunder Storm - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/245-thunder-storm/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 3,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Sparked Out",
-          "text_raw": "Assist in 1 Division Rivals match.",
-          "reward_raw": "",
-          "mode_raw": "Rivals",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/245-thunder-storm/||assist in 1 division rivals match.||sparked out"
-        },
-        {
-          "order": 2,
-          "name_raw": "Shock and Awe",
-          "text_raw": "Score a finesse goal in 2 separate matches in Squad Battles on min. Semi-Pro difficulty.",
-          "reward_raw": "Thunderstruck Regular Badge",
-          "mode_raw": "Squad Battles",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/245-thunder-storm/||score a finesse goal in 2 separate matches in squad battles on min. semi-pro difficulty.||shock and awe"
-        },
-        {
-          "order": 3,
-          "name_raw": "Lightning Bolt",
-          "text_raw": "Assist in 1 match in any FUT game mode.",
-          "reward_raw": "Thunderstruck Regular Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/245-thunder-storm/||assist in 1 match in any fut game mode.||lightning bolt"
-        }
-      ]
-    },
-    {
-      "group_id": "G012",
-      "mission_group_name": "Ultimate Weekly Play Objective Week 3 - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/202-ultimate-weekly-play-objective-week-3/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 2,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Ultimate Weekly Play Objective Week 3 - EA SPORTS FC 27 Objectives",
-          "text_raw": "Play matches in any FUT game mode to make progress in the Ultimate Weekly Play Completionist.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/202-ultimate-weekly-play-objective-week-3/||play matches in any fut game mode to make progress in the ultimate weekly play completionist.||ultimate weekly play objective week 3 - ea sports fc 27 objectives"
-        },
-        {
-          "order": 2,
-          "name_raw": "Play 2",
-          "text_raw": "Play 2 matches in any game mode.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/202-ultimate-weekly-play-objective-week-3/||play 2 matches in any game mode.||play 2"
-        }
-      ]
-    },
-    {
       "group_id": "G013",
-      "mission_group_name": "Storm Supplies - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 6,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Play 30",
-          "text_raw": "Play 30 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "1x 2x 75+ Gold Players Pack / 1x 10x 80+ Gold Players Pack / 1x 10x 84-86 Gold Players Pack / 20X 78+ Gold Players Pack",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/||play 30 matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||play 30"
-        },
-        {
-          "order": 2,
-          "name_raw": "Play 20",
-          "text_raw": "Play 20 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "20X 78+ Gold Players Pack / 15X 78+ Gold Players Pack / 10X 78+ Gold Players Pack",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/||play 20 matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||play 20"
-        },
-        {
-          "order": 3,
-          "name_raw": "Play 15",
-          "text_raw": "Play 15 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "15X 78+ Gold Players Pack / 10X 78+ Gold Players Pack / 5X 78+ Gold Players Pack",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/||play 15 matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||play 15"
-        },
-        {
-          "order": 4,
-          "name_raw": "Play 10",
-          "text_raw": "Play 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "10X 78+ Gold Players Pack / 5X 78+ Gold Players Pack / 3X 78+ Gold Players Pack",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/||play 10 matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||play 10"
-        },
-        {
-          "order": 5,
-          "name_raw": "Play 5",
-          "text_raw": "Play 5 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "5X 78+ Gold Players Pack / 3X 78+ Gold Players Pack / 2X 75+ Gold Players Pack",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/||play 5 matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||play 5"
-        },
-        {
-          "order": 6,
-          "name_raw": "Play 3",
-          "text_raw": "Play 3 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "3X 78+ Gold Players Pack / 2X 75+ Gold Players Pack",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/||play 3 matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||play 3"
-        }
-      ]
-    },
-    {
-      "group_id": "G014",
-      "mission_group_name": "Thunderstruck Live Event Completionist - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/234-thunderstruck-live-event-completionist/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 1,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Thunderstruck Live Event Completionist - EA SPORTS FC 27 Objectives",
-          "text_raw": "Complete the Thunderstruck Live Event Completionist to earn Thunderstruck Tokens!",
-          "reward_raw": "",
-          "mode_raw": "Live Events",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/234-thunderstruck-live-event-completionist/||complete the thunderstruck live event completionist to earn thunderstruck tokens!||thunderstruck live event completionist - ea sports fc 27 objectives"
-        }
-      ]
-    },
-    {
-      "group_id": "G015",
       "mission_group_name": "FC Pro Teams - EA SPORTS FC 27 Objectives",
       "objective_type": "FC Pro",
       "url": "https://www.fut.gg/objectives/fc-pro/198-fc-pro-teams/",
@@ -735,493 +699,11 @@
       ]
     },
     {
-      "group_id": "G016",
-      "mission_group_name": "Thunderstruck Daily Play Completionist - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 17,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Complete the Thunderstruck Daily Play objectives to earn rew",
-          "text_raw": "Complete the Thunderstruck Daily Play objectives to earn rewards! All rewards are untradeable.",
-          "reward_raw": "Thunderstruck Premium Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objectives to earn rewards! all rewards are untradeable.||complete the thunderstruck daily play objectives to earn rew"
-        },
-        {
-          "order": 2,
-          "name_raw": "Complete 10",
-          "text_raw": "Complete 10",
-          "reward_raw": "1x Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 10||complete 10"
-        },
-        {
-          "order": 3,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 10 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 10 times.",
-          "reward_raw": "1x Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 10 times.||complete the thunderstruck daily play objective 10 times."
-        },
-        {
-          "order": 4,
-          "name_raw": "Complete 9",
-          "text_raw": "Complete 9",
-          "reward_raw": "1x Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 9||complete 9"
-        },
-        {
-          "order": 5,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 9 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 9 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 9 times.||complete the thunderstruck daily play objective 9 times."
-        },
-        {
-          "order": 6,
-          "name_raw": "Complete 7",
-          "text_raw": "Complete 7",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 7||complete 7"
-        },
-        {
-          "order": 7,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 7 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 7 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 7 times.||complete the thunderstruck daily play objective 7 times."
-        },
-        {
-          "order": 8,
-          "name_raw": "Complete 5",
-          "text_raw": "Complete 5",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 5||complete 5"
-        },
-        {
-          "order": 9,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 5 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 5 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 5 times.||complete the thunderstruck daily play objective 5 times."
-        },
-        {
-          "order": 10,
-          "name_raw": "Complete 4",
-          "text_raw": "Complete 4",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 4||complete 4"
-        },
-        {
-          "order": 11,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 4 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 4 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 4 times.||complete the thunderstruck daily play objective 4 times."
-        },
-        {
-          "order": 12,
-          "name_raw": "Complete 3",
-          "text_raw": "Complete 3",
-          "reward_raw": "Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 3||complete 3"
-        },
-        {
-          "order": 13,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 3 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 3 times.",
-          "reward_raw": "Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 3 times.||complete the thunderstruck daily play objective 3 times."
-        },
-        {
-          "order": 14,
-          "name_raw": "Complete 2",
-          "text_raw": "Complete 2",
-          "reward_raw": "Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 2||complete 2"
-        },
-        {
-          "order": 15,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 2 times.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 2 times.",
-          "reward_raw": "Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 2 times.||complete the thunderstruck daily play objective 2 times."
-        },
-        {
-          "order": 16,
-          "name_raw": "Complete 1",
-          "text_raw": "Complete 1",
-          "reward_raw": "Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete 1||complete 1"
-        },
-        {
-          "order": 17,
-          "name_raw": "Complete the Thunderstruck Daily Play Objective 1 time.",
-          "text_raw": "Complete the Thunderstruck Daily Play Objective 1 time.",
-          "reward_raw": "Consumables Pack",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/||complete the thunderstruck daily play objective 1 time.||complete the thunderstruck daily play objective 1 time."
-        }
-      ]
-    },
-    {
-      "group_id": "G017",
-      "mission_group_name": "Daily Login Upgrade SBC Completionist - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 17,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Complete the Daily Login Upgrade SBC Completionist to earn a",
-          "text_raw": "Complete the Daily Login Upgrade SBC Completionist to earn additional rewards! All rewards are untradeable.",
-          "reward_raw": "Thunderstruck Premium Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the daily login upgrade sbc completionist to earn additional rewards! all rewards are untradeable.||complete the daily login upgrade sbc completionist to earn a"
-        },
-        {
-          "order": 2,
-          "name_raw": "Complete 10",
-          "text_raw": "Complete 10",
-          "reward_raw": "Thunderstruck Premium Badge / Thunderstruck Regular Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 10||complete 10"
-        },
-        {
-          "order": 3,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 10 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 10 times.",
-          "reward_raw": "Thunderstruck Regular Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 10 times.||complete the thunderstruck daily log in sbc 10 times."
-        },
-        {
-          "order": 4,
-          "name_raw": "Complete 9",
-          "text_raw": "Complete 9",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 9||complete 9"
-        },
-        {
-          "order": 5,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 9 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 9 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 9 times.||complete the thunderstruck daily log in sbc 9 times."
-        },
-        {
-          "order": 6,
-          "name_raw": "Complete 7",
-          "text_raw": "Complete 7",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 7||complete 7"
-        },
-        {
-          "order": 7,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 7 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 7 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 7 times.||complete the thunderstruck daily log in sbc 7 times."
-        },
-        {
-          "order": 8,
-          "name_raw": "Complete 5",
-          "text_raw": "Complete 5",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 5||complete 5"
-        },
-        {
-          "order": 9,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 5 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 5 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 5 times.||complete the thunderstruck daily log in sbc 5 times."
-        },
-        {
-          "order": 10,
-          "name_raw": "Complete 4",
-          "text_raw": "Complete 4",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 4||complete 4"
-        },
-        {
-          "order": 11,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 4 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 4 times.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 4 times.||complete the thunderstruck daily log in sbc 4 times."
-        },
-        {
-          "order": 12,
-          "name_raw": "Complete 3",
-          "text_raw": "Complete 3",
-          "reward_raw": "Warren Zaïre-Emery (Loan)",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 3||complete 3"
-        },
-        {
-          "order": 13,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 3 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 3 times.",
-          "reward_raw": "Warren Zaïre-Emery (Loan)",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 3 times.||complete the thunderstruck daily log in sbc 3 times."
-        },
-        {
-          "order": 14,
-          "name_raw": "Complete 2",
-          "text_raw": "Complete 2",
-          "reward_raw": "Warren Zaïre-Emery (Loan)",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 2||complete 2"
-        },
-        {
-          "order": 15,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 2 times.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 2 times.",
-          "reward_raw": "Warren Zaïre-Emery (Loan) / Thunderstruck Regular Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 2 times.||complete the thunderstruck daily log in sbc 2 times."
-        },
-        {
-          "order": 16,
-          "name_raw": "Complete 1",
-          "text_raw": "Complete 1",
-          "reward_raw": "Warren Zaïre-Emery (Loan) / Thunderstruck Regular Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete 1||complete 1"
-        },
-        {
-          "order": 17,
-          "name_raw": "Complete the Thunderstruck Daily Log in SBC 1 time.",
-          "text_raw": "Complete the Thunderstruck Daily Log in SBC 1 time.",
-          "reward_raw": "Warren Zaïre-Emery (Loan) / Thunderstruck Regular Badge",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/||complete the thunderstruck daily log in sbc 1 time.||complete the thunderstruck daily log in sbc 1 time."
-        }
-      ]
-    },
-    {
-      "group_id": "G018",
-      "mission_group_name": "Storm Chaser - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 7,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Low Driven",
-          "text_raw": "Score a low driven goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||score a low driven goal in 15 separate matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||low driven"
-        },
-        {
-          "order": 2,
-          "name_raw": "Ground Through Balls",
-          "text_raw": "Assist with a ground through ball in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||assist with a ground through ball in 15 separate matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||ground through balls"
-        },
-        {
-          "order": 3,
-          "name_raw": "Defensive Class",
-          "text_raw": "Concede less than 3 goals in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-          "reward_raw": "",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||concede less than 3 goals in 10 separate matches in squad battles on min. semi-pro difficulty (or rush/rivals/champions/live events).||defensive class"
-        },
-        {
-          "order": 4,
-          "name_raw": "Lofted Through Balls",
-          "text_raw": "Assist 25 goals with a lofted through ball in any FUT game mode.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||assist 25 goals with a lofted through ball in any fut game mode.||lofted through balls"
-        },
-        {
-          "order": 5,
-          "name_raw": "Finesses",
-          "text_raw": "Score 25 finesse goals in any FUT game mode.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||score 25 finesse goals in any fut game mode.||finesses"
-        },
-        {
-          "order": 6,
-          "name_raw": "Assister",
-          "text_raw": "Assist 50 goals in any FUT game mode.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||assist 50 goals in any fut game mode.||assister"
-        },
-        {
-          "order": 7,
-          "name_raw": "Score 50",
-          "text_raw": "Score 50 goals in any FUT game mode.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/||score 50 goals in any fut game mode.||score 50"
-        }
-      ]
-    },
-    {
-      "group_id": "G019",
-      "mission_group_name": "Thunderstruck Daily Play - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/209-thunderstruck-daily-play/",
-      "campaign_expires": "Expires in 23 hours",
-      "campaign_deadline_kst": "12/5 01:00",
-      "campaign_deadline_iso": "2026-12-05T01:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 2,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Thunderstruck Daily Play - EA SPORTS FC 27 Objectives",
-          "text_raw": "Complete 1 of 3 objectives in any Football Ultimate Team game mode to earn rewards every 24 hours! All rewards are untradeable.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/209-thunderstruck-daily-play/||complete 1 of 3 objectives in any football ultimate team game mode to earn rewards every 24 hours! all rewards are untradeable.||thunderstruck daily play - ea sports fc 27 objectives"
-        },
-        {
-          "order": 2,
-          "name_raw": "Play 3",
-          "text_raw": "Play 3 matches in any FUT game mode.",
-          "reward_raw": "",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/209-thunderstruck-daily-play/||play 3 matches in any fut game mode.||play 3"
-        }
-      ]
-    },
-    {
-      "group_id": "G020",
+      "group_id": "G014",
       "mission_group_name": "Ultimate Weekly Play Completionist - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/208-ultimate-weekly-play-completionist/",
-      "campaign_expires": "Expires in 8 days",
+      "campaign_expires": "Expires in 7 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -1320,11 +802,11 @@
       ]
     },
     {
-      "group_id": "G021",
+      "group_id": "G015",
       "mission_group_name": "HOF Unleashed Gallery - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/199-hof-unleashed-gallery/",
-      "campaign_expires": "Expires in 8 days",
+      "campaign_expires": "Expires in 7 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -1393,7 +875,7 @@
       ]
     },
     {
-      "group_id": "G022",
+      "group_id": "G016",
       "mission_group_name": "Gallery Foundations - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/123-gallery-foundations/",
@@ -1416,7 +898,7 @@
       ]
     },
     {
-      "group_id": "G023",
+      "group_id": "G017",
       "mission_group_name": "Claim the Armband - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/112-claim-the-armband/",
@@ -1469,7 +951,7 @@
       ]
     },
     {
-      "group_id": "G024",
+      "group_id": "G018",
       "mission_group_name": "Ted Lasso's Masterclass - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/98-ted-lassos-masterclass/",
@@ -1532,50 +1014,60 @@
       ]
     },
     {
-      "group_id": "G025",
-      "mission_group_name": "Squad Battles Milestone - EA SPORTS FC 27 Objectives",
+      "group_id": "G019",
+      "mission_group_name": "Live Events Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
-      "url": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/",
+      "url": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/",
       "campaign_expires": "Expires in 5 years",
       "campaign_deadline_kst": "",
       "campaign_deadline_iso": "",
       "is_new_group": "Yes",
-      "new_objective_count": 3,
+      "new_objective_count": 4,
       "objectives": [
         {
           "order": 1,
-          "name_raw": "Play 15",
-          "text_raw": "Play 15 Squad Battles Matches on any difficulty.",
-          "reward_raw": "2x 75+ Gold Player Pack / 1x x2 Players Pack / 1x Large Gold Pack / 75+ Gold Player Pack",
-          "mode_raw": "Squad Battles",
+          "name_raw": "Live Events Milestone - EA SPORTS FC 27 Objectives",
+          "text_raw": "Get acquainted with Live Events matches.",
+          "reward_raw": "1 Of 2 80+ Gold Player Pick",
+          "mode_raw": "Live Events",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/||play 15 squad battles matches on any difficulty.||play 15"
+          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||get acquainted with live events matches.||live events milestone - ea sports fc 27 objectives"
         },
         {
           "order": 2,
-          "name_raw": "Play 10",
-          "text_raw": "Play 10 Squad Battles Matches on any difficulty.",
-          "reward_raw": "75+ Gold Player Pack / X2 Players Pack / Coin Boost",
-          "mode_raw": "Squad Battles",
+          "name_raw": "Play 20",
+          "text_raw": "Play 20 Live Events matches.",
+          "reward_raw": "1 Of 2 80+ Gold Player Pick / 1x Small Gold Players Pack / 1x Jumbo Gold Pack / Small Gold Players Pack",
+          "mode_raw": "Live Events",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/||play 10 squad battles matches on any difficulty.||play 10"
+          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||play 20 live events matches.||play 20"
         },
         {
           "order": 3,
-          "name_raw": "Play 5",
-          "text_raw": "Play 5 Squad Battles Matches on any difficulty.",
-          "reward_raw": "75+ Gold Player Pack / Coin Boost",
-          "mode_raw": "Squad Battles",
+          "name_raw": "Play 10",
+          "text_raw": "Play 10 Live Events matches.",
+          "reward_raw": "Small Gold Players Pack / Jumbo Gold Pack / 1 Of 3 79+ Gold Player Pick",
+          "mode_raw": "Live Events",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/||play 5 squad battles matches on any difficulty.||play 5"
+          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||play 10 live events matches.||play 10"
+        },
+        {
+          "order": 4,
+          "name_raw": "Play 5",
+          "text_raw": "Play 5 Live Events matches.",
+          "reward_raw": "Jumbo Gold Pack / 1 Of 3 79+ Gold Player Pick",
+          "mode_raw": "Live Events",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||play 5 live events matches.||play 5"
         }
       ]
     },
     {
-      "group_id": "G026",
+      "group_id": "G020",
       "mission_group_name": "Draft Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/45-draft-milestone/",
@@ -1618,7 +1110,7 @@
       ]
     },
     {
-      "group_id": "G027",
+      "group_id": "G021",
       "mission_group_name": "Co-Op Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/46-co-op-milestone/",
@@ -1661,7 +1153,7 @@
       ]
     },
     {
-      "group_id": "G028",
+      "group_id": "G022",
       "mission_group_name": "Rush Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/50-rush-milestone/",
@@ -1734,7 +1226,7 @@
       ]
     },
     {
-      "group_id": "G029",
+      "group_id": "G023",
       "mission_group_name": "Moments Stars Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/51-moments-stars-milestone/",
@@ -1787,7 +1279,7 @@
       ]
     },
     {
-      "group_id": "G030",
+      "group_id": "G024",
       "mission_group_name": "Squad Building Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/49-squad-building-milestone/",
@@ -1840,7 +1332,7 @@
       ]
     },
     {
-      "group_id": "G031",
+      "group_id": "G025",
       "mission_group_name": "Transfer Market Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/47-transfer-market-milestone/",
@@ -1852,60 +1344,50 @@
       "objectives": []
     },
     {
-      "group_id": "G032",
-      "mission_group_name": "Live Events Milestone - EA SPORTS FC 27 Objectives",
+      "group_id": "G026",
+      "mission_group_name": "Squad Battles Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
-      "url": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/",
+      "url": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/",
       "campaign_expires": "Expires in 5 years",
       "campaign_deadline_kst": "",
       "campaign_deadline_iso": "",
       "is_new_group": "Yes",
-      "new_objective_count": 4,
+      "new_objective_count": 3,
       "objectives": [
         {
           "order": 1,
-          "name_raw": "Live Events Milestone - EA SPORTS FC 27 Objectives",
-          "text_raw": "Get acquainted with Live Events matches.",
-          "reward_raw": "1 Of 2 80+ Gold Player Pick",
-          "mode_raw": "Live Events",
+          "name_raw": "Play 15",
+          "text_raw": "Play 15 Squad Battles Matches on any difficulty.",
+          "reward_raw": "2x 75+ Gold Player Pack / 1x x2 Players Pack / 1x Large Gold Pack / 75+ Gold Player Pack",
+          "mode_raw": "Squad Battles",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||get acquainted with live events matches.||live events milestone - ea sports fc 27 objectives"
+          "objective_key": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/||play 15 squad battles matches on any difficulty.||play 15"
         },
         {
           "order": 2,
-          "name_raw": "Play 20",
-          "text_raw": "Play 20 Live Events matches.",
-          "reward_raw": "1 Of 2 80+ Gold Player Pick / 1x Small Gold Players Pack / 1x Jumbo Gold Pack / Small Gold Players Pack",
-          "mode_raw": "Live Events",
+          "name_raw": "Play 10",
+          "text_raw": "Play 10 Squad Battles Matches on any difficulty.",
+          "reward_raw": "75+ Gold Player Pack / X2 Players Pack / Coin Boost",
+          "mode_raw": "Squad Battles",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||play 20 live events matches.||play 20"
+          "objective_key": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/||play 10 squad battles matches on any difficulty.||play 10"
         },
         {
           "order": 3,
-          "name_raw": "Play 10",
-          "text_raw": "Play 10 Live Events matches.",
-          "reward_raw": "Small Gold Players Pack / Jumbo Gold Pack / 1 Of 3 79+ Gold Player Pick",
-          "mode_raw": "Live Events",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||play 10 live events matches.||play 10"
-        },
-        {
-          "order": 4,
           "name_raw": "Play 5",
-          "text_raw": "Play 5 Live Events matches.",
-          "reward_raw": "Jumbo Gold Pack / 1 Of 3 79+ Gold Player Pick",
-          "mode_raw": "Live Events",
+          "text_raw": "Play 5 Squad Battles Matches on any difficulty.",
+          "reward_raw": "75+ Gold Player Pack / Coin Boost",
+          "mode_raw": "Squad Battles",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/||play 5 live events matches.||play 5"
+          "objective_key": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/||play 5 squad battles matches on any difficulty.||play 5"
         }
       ]
     },
     {
-      "group_id": "G033",
+      "group_id": "G027",
       "mission_group_name": "Rivals Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/43-rivals-milestone/",
@@ -1948,7 +1430,7 @@
       ]
     },
     {
-      "group_id": "G034",
+      "group_id": "G028",
       "mission_group_name": "Champions Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/44-champions-milestone/",
@@ -1991,7 +1473,7 @@
       ]
     },
     {
-      "group_id": "G035",
+      "group_id": "G029",
       "mission_group_name": "Gallery Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/81-gallery-milestone/",
@@ -2005,10 +1487,37 @@
   ],
   "collected_urls": [
     {
+      "URL": "https://www.fut.gg/objectives/campaigns/273-play-3/",
+      "Objective_Type": "Campaign",
+      "Link_Text": "",
+      "Parent_Text": "NEW Play 3 Complete these objectives to earn rewards. All rewards are untradeable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/",
+      "Objective_Type": "Campaign",
+      "Link_Text": "",
+      "Parent_Text": "NEW Ultimate Gauntlet 5 Complete 8 of 10 challenges in the Ultimate Gauntlet 5 and earn exclusive rewards! All rewards are untradable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/",
+      "Objective_Type": "Campaign",
+      "Link_Text": "",
+      "Parent_Text": "NEW Ultimate Weekly Play Objective Week 4 Play matches in any FUT game mode to make progress in the Ultimate Weekly Play Completionist. Shadow",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
       "URL": "https://www.fut.gg/objectives/campaigns/269-daily-fixings/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Daily Fixings Complete these objectives to earn rewards. All rewards are untradeable. 10X 78+ Gold Players Pack",
+      "Parent_Text": "Daily Fixings Complete these objectives to earn rewards. All rewards are untradeable. 10X 78+ Gold Players Pack",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -2017,34 +1526,7 @@
       "URL": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/",
       "Objective_Type": "Seasonal",
       "Link_Text": "",
-      "Parent_Text": "NEW Weekly Rush Points Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable. 100 PL Barclaysmen Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "NEW Season 3 PL Barclaysmen Tiered Objective Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
-      "Objective_Type": "Seasonal",
-      "Link_Text": "",
-      "Parent_Text": "NEW London Blues Celebrate Chelsea's dominance at the start of the era and earn exclusive rewards! All rewards are untradable. 7 Frank Lampard (Loan) 300 PL Barclaysmen Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
-      "Objective_Type": "Seasonal",
-      "Link_Text": "",
-      "Parent_Text": "NEW Welcome to Premier League Barclaysmen Welcome to Premier League Barclaysmen! Complete this objective to earn rewards. All rewards are untradeable. Premier League Starting Xi Pack",
+      "Parent_Text": "Weekly Rush Points Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable. 100 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -2053,7 +1535,7 @@
       "URL": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/",
       "Objective_Type": "Seasonal",
       "Link_Text": "",
-      "Parent_Text": "NEW Weekly Objectives Complete Weekly Objectives to earn SP! 250 SP",
+      "Parent_Text": "Weekly Objectives Complete Weekly Objectives to earn SP! 250 SP",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -2062,16 +1544,34 @@
       "URL": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/",
       "Objective_Type": "Seasonal",
       "Link_Text": "",
-      "Parent_Text": "NEW Daily Objectives Play, complete and earn SP from daily objective every 24 hours! 10 SP",
+      "Parent_Text": "Daily Objectives Play, complete and earn SP from daily objective every 24 hours! 10 SP",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/campaigns/240-thunderstruck-mystery-ball/",
+      "URL": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "Welcome to Premier League Barclaysmen Welcome to Premier League Barclaysmen! Complete this objective to earn rewards. All rewards are untradeable. Premier League Starting Xi Pack",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "London Blues Celebrate Chelsea's dominance at the start of the era and earn exclusive rewards! All rewards are untradable. 7 Frank Lampard (Loan) 300 PL Barclaysmen Tokens",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "Thunderstruck Mystery Ball Compete in the Thunderstruck Mystery Ball event to earn Thunderstruck Tokens! 150 Thunderstruck Tokens",
+      "Parent_Text": "Season 3 PL Barclaysmen Tiered Objective Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -2095,82 +1595,10 @@
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/campaigns/245-thunder-storm/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Thunder Storm Bring the boom for Thunderstruck! Complete 3 of the 5 available challenges to earn your reward. All rewards are untradeable. 100 Thunderstruck Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/202-ultimate-weekly-play-objective-week-3/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Ultimate Weekly Play Objective Week 3 Play matches in any FUT game mode to make progress in the Ultimate Weekly Play Completionist. Shadow",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/252-storm-supplies/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Storm Supplies Get ready for the Storm by completing objectives to earn packs and gear up your squad for what’s coming next. All rewards are untradeable. 10X 80+ Gold Players Pack 10X 84-86 Gold Players Pack",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/234-thunderstruck-live-event-completionist/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Thunderstruck Live Event Completionist Complete the Thunderstruck Live Event Completionist to earn Thunderstruck Tokens! 275 Thunderstruck Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
       "URL": "https://www.fut.gg/objectives/fc-pro/198-fc-pro-teams/",
       "Objective_Type": "FC Pro",
       "Link_Text": "",
       "Parent_Text": "FC Pro Teams Build your collection of FC Pro Team Crests and Kits by completing the objective. All rewards are untradeable. Award",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/233-thunderstruck-daily-play-completionist/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Thunderstruck Daily Play Completionist Complete the Thunderstruck Daily Play objectives to earn rewards! All rewards are untradeable. Thunderstruck Premium Badge 100 Thunderstruck Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/219-daily-login-upgrade-sbc-completionist/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Daily Login Upgrade SBC Completionist Complete the Daily Login Upgrade SBC Completionist to earn additional rewards! All rewards are untradeable. Thunderstruck Premium Badge 100 Thunderstruck Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/211-storm-chaser/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Storm Chaser Consistency is your best weapon. Conquer the Storm Chaser at your own pace, complete each challenge along the way, and unlock a wave of special rewards designed to take your squad to the next level. All rewards are untradable. Thunderstruck Premium Badge 200 Thunderstruck Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/campaigns/209-thunderstruck-daily-play/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Thunderstruck Daily Play Complete 1 of 3 objectives in any Football Ultimate Team game mode to earn rewards every 24 hours! All rewards are untradeable. 15 Thunderstruck Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -2221,10 +1649,10 @@
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/",
+      "URL": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/",
       "Objective_Type": "Milestone",
       "Link_Text": "",
-      "Parent_Text": "Squad Battles Milestone The challenge is set. Take to the pitch in Squad Battles and battle through the competition. Large Gold Pack",
+      "Parent_Text": "Live Events Milestone Get acquainted with Live Events matches. 1 Of 2 80+ Gold Player Pick",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -2284,10 +1712,10 @@
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/",
+      "URL": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/",
       "Objective_Type": "Milestone",
       "Link_Text": "",
-      "Parent_Text": "Live Events Milestone Get acquainted with Live Events matches. 1 Of 2 80+ Gold Player Pick",
+      "Parent_Text": "Squad Battles Milestone The challenge is set. Take to the pitch in Squad Battles and battle through the competition. Large Gold Pack",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
