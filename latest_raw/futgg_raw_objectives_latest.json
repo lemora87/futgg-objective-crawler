@@ -1,16 +1,79 @@
 {
   "manifest": {
-    "Generated_At_KST": "2026-12-05 08:40:50",
-    "Deadline_Base_KST": "2026-12-05 02:00:00",
-    "Mission_Group_Count": 29,
-    "Objective_Row_Count": 110,
-    "New_Objective_Count": 110,
+    "Generated_At_KST": "2026-12-06 08:05:04",
+    "Deadline_Base_KST": "2026-12-06 02:00:00",
+    "Mission_Group_Count": 30,
+    "Objective_Row_Count": 115,
+    "New_Objective_Count": 115,
     "Error_Count": 2,
     "Purpose": "RAW collection only. Do not trust this file as parsed mission guide; upload it to ChatGPT/manual review for route optimization."
   },
   "missions": [
     {
       "group_id": "G001",
+      "mission_group_name": "Premier League Showcase - EA SPORTS FC 27 Objectives",
+      "objective_type": "Campaign",
+      "url": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
+      "campaign_expires": "Expires in 7 days",
+      "campaign_deadline_kst": "12/13 02:00",
+      "campaign_deadline_iso": "2026-12-13T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 5,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Win 8",
+          "text_raw": "Win 8 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
+          "reward_raw": "250 SP / 50 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||win 8 matches in any fut game mode while having min. 7 pl players in your starting 11.||win 8"
+        },
+        {
+          "order": 2,
+          "name_raw": "Play 15",
+          "text_raw": "Play 15 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
+          "reward_raw": "50 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||play 15 matches in any fut game mode while having min. 7 pl players in your starting 11.||play 15"
+        },
+        {
+          "order": 3,
+          "name_raw": "Premier 10",
+          "text_raw": "Score at least 1 goal per match using PL players in 10 separate matches in any Football Ultimate Team game mode.",
+          "reward_raw": "50 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||score at least 1 goal per match using pl players in 10 separate matches in any football ultimate team game mode.||premier 10"
+        },
+        {
+          "order": 4,
+          "name_raw": "Score 25",
+          "text_raw": "Score 25 goals using PL players in any Football Ultimate Team game mode.",
+          "reward_raw": "50 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||score 25 goals using pl players in any football ultimate team game mode.||score 25"
+        },
+        {
+          "order": 5,
+          "name_raw": "Score 5",
+          "text_raw": "Score 5 goals using PL players in any Football Ultimate Team game mode.",
+          "reward_raw": "50 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||score 5 goals using pl players in any football ultimate team game mode.||score 5"
+        }
+      ]
+    },
+    {
+      "group_id": "G002",
       "mission_group_name": "Play 3 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/273-play-3/",
@@ -33,11 +96,11 @@
       ]
     },
     {
-      "group_id": "G002",
+      "group_id": "G003",
       "mission_group_name": "Ultimate Gauntlet 5 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -136,11 +199,11 @@
       ]
     },
     {
-      "group_id": "G003",
+      "group_id": "G004",
       "mission_group_name": "Ultimate Weekly Play Objective Week 4 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -169,11 +232,11 @@
       ]
     },
     {
-      "group_id": "G004",
+      "group_id": "G005",
       "mission_group_name": "Daily Fixings - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/269-daily-fixings/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -222,11 +285,11 @@
       ]
     },
     {
-      "group_id": "G005",
+      "group_id": "G006",
       "mission_group_name": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -295,11 +358,11 @@
       ]
     },
     {
-      "group_id": "G006",
+      "group_id": "G007",
       "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -338,11 +401,11 @@
       ]
     },
     {
-      "group_id": "G007",
+      "group_id": "G008",
       "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -361,7 +424,7 @@
       ]
     },
     {
-      "group_id": "G008",
+      "group_id": "G009",
       "mission_group_name": "Welcome to Premier League Barclaysmen - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
@@ -394,7 +457,7 @@
       ]
     },
     {
-      "group_id": "G009",
+      "group_id": "G010",
       "mission_group_name": "London Blues - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
@@ -437,7 +500,7 @@
       ]
     },
     {
-      "group_id": "G010",
+      "group_id": "G011",
       "mission_group_name": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
@@ -460,11 +523,11 @@
       ]
     },
     {
-      "group_id": "G011",
+      "group_id": "G012",
       "mission_group_name": "Premier League Barclaysmen Era Home Kit - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
-      "campaign_expires": "Expires in 27 days",
+      "campaign_expires": "Expires in 26 days",
       "campaign_deadline_kst": "1/1 02:00",
       "campaign_deadline_iso": "2027-01-01T02:00+09:00",
       "is_new_group": "Yes",
@@ -483,11 +546,11 @@
       ]
     },
     {
-      "group_id": "G012",
+      "group_id": "G013",
       "mission_group_name": "FC Pro Open Matchday 1&2 - EA SPORTS FC 27 Objectives",
       "objective_type": "FC Pro",
       "url": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/",
-      "campaign_expires": "Expires in 4 days",
+      "campaign_expires": "Expires in 3 days",
       "campaign_deadline_kst": "12/9 02:00",
       "campaign_deadline_iso": "2026-12-09T02:00+09:00",
       "is_new_group": "Yes",
@@ -536,7 +599,7 @@
       ]
     },
     {
-      "group_id": "G013",
+      "group_id": "G014",
       "mission_group_name": "FC Pro Teams - EA SPORTS FC 27 Objectives",
       "objective_type": "FC Pro",
       "url": "https://www.fut.gg/objectives/fc-pro/198-fc-pro-teams/",
@@ -699,11 +762,11 @@
       ]
     },
     {
-      "group_id": "G014",
+      "group_id": "G015",
       "mission_group_name": "Ultimate Weekly Play Completionist - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/208-ultimate-weekly-play-completionist/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -802,11 +865,11 @@
       ]
     },
     {
-      "group_id": "G015",
+      "group_id": "G016",
       "mission_group_name": "HOF Unleashed Gallery - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/199-hof-unleashed-gallery/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -875,7 +938,7 @@
       ]
     },
     {
-      "group_id": "G016",
+      "group_id": "G017",
       "mission_group_name": "Gallery Foundations - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/123-gallery-foundations/",
@@ -898,7 +961,7 @@
       ]
     },
     {
-      "group_id": "G017",
+      "group_id": "G018",
       "mission_group_name": "Claim the Armband - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/112-claim-the-armband/",
@@ -951,7 +1014,7 @@
       ]
     },
     {
-      "group_id": "G018",
+      "group_id": "G019",
       "mission_group_name": "Ted Lasso's Masterclass - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/98-ted-lassos-masterclass/",
@@ -1014,7 +1077,7 @@
       ]
     },
     {
-      "group_id": "G019",
+      "group_id": "G020",
       "mission_group_name": "Live Events Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/",
@@ -1067,7 +1130,7 @@
       ]
     },
     {
-      "group_id": "G020",
+      "group_id": "G021",
       "mission_group_name": "Draft Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/45-draft-milestone/",
@@ -1110,7 +1173,7 @@
       ]
     },
     {
-      "group_id": "G021",
+      "group_id": "G022",
       "mission_group_name": "Co-Op Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/46-co-op-milestone/",
@@ -1153,7 +1216,7 @@
       ]
     },
     {
-      "group_id": "G022",
+      "group_id": "G023",
       "mission_group_name": "Rush Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/50-rush-milestone/",
@@ -1226,7 +1289,7 @@
       ]
     },
     {
-      "group_id": "G023",
+      "group_id": "G024",
       "mission_group_name": "Moments Stars Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/51-moments-stars-milestone/",
@@ -1279,7 +1342,7 @@
       ]
     },
     {
-      "group_id": "G024",
+      "group_id": "G025",
       "mission_group_name": "Squad Building Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/49-squad-building-milestone/",
@@ -1332,7 +1395,7 @@
       ]
     },
     {
-      "group_id": "G025",
+      "group_id": "G026",
       "mission_group_name": "Transfer Market Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/47-transfer-market-milestone/",
@@ -1344,7 +1407,7 @@
       "objectives": []
     },
     {
-      "group_id": "G026",
+      "group_id": "G027",
       "mission_group_name": "Squad Battles Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/",
@@ -1387,7 +1450,7 @@
       ]
     },
     {
-      "group_id": "G027",
+      "group_id": "G028",
       "mission_group_name": "Rivals Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/43-rivals-milestone/",
@@ -1430,7 +1493,7 @@
       ]
     },
     {
-      "group_id": "G028",
+      "group_id": "G029",
       "mission_group_name": "Champions Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/44-champions-milestone/",
@@ -1473,7 +1536,7 @@
       ]
     },
     {
-      "group_id": "G029",
+      "group_id": "G030",
       "mission_group_name": "Gallery Milestone - EA SPORTS FC 27 Objectives",
       "objective_type": "Milestone",
       "url": "https://www.fut.gg/objectives/milestones/81-gallery-milestone/",
@@ -1487,10 +1550,19 @@
   ],
   "collected_urls": [
     {
+      "URL": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
+      "Objective_Type": "Campaign",
+      "Link_Text": "",
+      "Parent_Text": "NEW Premier League Showcase Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable. PL Barclaysmen Premium Badge 150 PL Barclaysmen Tokens",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
       "URL": "https://www.fut.gg/objectives/campaigns/273-play-3/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Play 3 Complete these objectives to earn rewards. All rewards are untradeable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
+      "Parent_Text": "Play 3 Complete these objectives to earn rewards. All rewards are untradeable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1499,7 +1571,7 @@
       "URL": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Ultimate Gauntlet 5 Complete 8 of 10 challenges in the Ultimate Gauntlet 5 and earn exclusive rewards! All rewards are untradable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
+      "Parent_Text": "Ultimate Gauntlet 5 Complete 8 of 10 challenges in the Ultimate Gauntlet 5 and earn exclusive rewards! All rewards are untradable. 4X 85+ Gold Players Pack 250 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1508,7 +1580,7 @@
       "URL": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Ultimate Weekly Play Objective Week 4 Play matches in any FUT game mode to make progress in the Ultimate Weekly Play Completionist. Shadow",
+      "Parent_Text": "Ultimate Weekly Play Objective Week 4 Play matches in any FUT game mode to make progress in the Ultimate Weekly Play Completionist. Shadow",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
