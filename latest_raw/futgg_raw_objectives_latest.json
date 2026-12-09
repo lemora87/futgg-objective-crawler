@@ -1,11 +1,11 @@
 {
   "manifest": {
-    "Generated_At_KST": "2026-12-08 14:33:40",
-    "Deadline_Base_KST": "2026-12-08 02:00:00",
-    "Mission_Group_Count": 30,
-    "Objective_Row_Count": 115,
-    "New_Objective_Count": 115,
-    "Error_Count": 2,
+    "Generated_At_KST": "2026-12-09 11:18:00",
+    "Deadline_Base_KST": "2026-12-09 02:00:00",
+    "Mission_Group_Count": 29,
+    "Objective_Row_Count": 111,
+    "New_Objective_Count": 111,
+    "Error_Count": 3,
     "Purpose": "RAW collection only. Do not trust this file as parsed mission guide; upload it to ChatGPT/manual review for route optimization."
   },
   "missions": [
@@ -14,7 +14,7 @@
       "mission_group_name": "Premier League Showcase - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
-      "campaign_expires": "Expires in 5 days",
+      "campaign_expires": "Expires in 4 days",
       "campaign_deadline_kst": "12/13 02:00",
       "campaign_deadline_iso": "2026-12-13T02:00+09:00",
       "is_new_group": "Yes",
@@ -100,7 +100,7 @@
       "mission_group_name": "Ultimate Gauntlet 5 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/",
-      "campaign_expires": "Expires in 4 days",
+      "campaign_expires": "Expires in 3 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -203,7 +203,7 @@
       "mission_group_name": "Ultimate Weekly Play Objective Week 4 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/",
-      "campaign_expires": "Expires in 4 days",
+      "campaign_expires": "Expires in 3 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -236,7 +236,7 @@
       "mission_group_name": "Daily Fixings - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/269-daily-fixings/",
-      "campaign_expires": "Expires in 3 days",
+      "campaign_expires": "Expires in 2 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -289,7 +289,7 @@
       "mission_group_name": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/",
-      "campaign_expires": "Expires in 3 days",
+      "campaign_expires": "Expires in 2 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -362,7 +362,7 @@
       "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/",
-      "campaign_expires": "Expires in 3 days",
+      "campaign_expires": "Expires in 2 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -405,7 +405,7 @@
       "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/",
-      "campaign_expires": "Expires in 3 days",
+      "campaign_expires": "Expires in 2 days",
       "campaign_deadline_kst": "12/11 02:00",
       "campaign_deadline_iso": "2026-12-11T02:00+09:00",
       "is_new_group": "Yes",
@@ -527,7 +527,7 @@
       "mission_group_name": "Premier League Barclaysmen Era Home Kit - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
-      "campaign_expires": "Expires in 24 days",
+      "campaign_expires": "Expires in 23 days",
       "campaign_deadline_kst": "1/1 02:00",
       "campaign_deadline_iso": "2027-01-01T02:00+09:00",
       "is_new_group": "Yes",
@@ -542,59 +542,6 @@
           "difficulty_raw": "",
           "is_new": "Yes",
           "objective_key": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/||score 3 goals in any football ultimate team game mode using players from the premier league.||premier league finisher"
-        }
-      ]
-    },
-    {
-      "group_id": "G013",
-      "mission_group_name": "FC Pro Open Matchday 1&2 - EA SPORTS FC 27 Objectives",
-      "objective_type": "FC Pro",
-      "url": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/",
-      "campaign_expires": "Expires in 12 hours",
-      "campaign_deadline_kst": "12/8 14:00",
-      "campaign_deadline_iso": "2026-12-08T14:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 4,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Matchday 2",
-          "text_raw": "Watch the FC Pro Open Matchday 2 broadcast for at least 60 minutes. Broadcast will go live on December 1 at 18:00 UTC until 22:00 UTC.",
-          "reward_raw": "2x 5x 82+ Gold Players Pack / 1x FC Pro Live Team 1 Guarantee Pack / 1x 3x 84+ Gold Players Pack / Fc Pro Live Team 2 Guarantee Pack",
-          "mode_raw": "Watch / FC Pro",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/||watch the fc pro open matchday 2 broadcast for at least 60 minutes. broadcast will go live on december 1 at 18:00 utc until 22:00 utc.||matchday 2"
-        },
-        {
-          "order": 2,
-          "name_raw": "Matchday 2",
-          "text_raw": "Watch the FC Pro Open Matchday 2 broadcast for at least 15 minutes. Broadcast will go live on December 1 at 18:00 UTC until 22:00 UTC.",
-          "reward_raw": "Fc Pro Live Team 2 Guarantee Pack / 5X 82+ Gold Players Pack / Fc Pro Live Team 1 Guarantee Pack",
-          "mode_raw": "Watch / FC Pro",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/||watch the fc pro open matchday 2 broadcast for at least 15 minutes. broadcast will go live on december 1 at 18:00 utc until 22:00 utc.||matchday 2"
-        },
-        {
-          "order": 3,
-          "name_raw": "Matchday 1",
-          "text_raw": "Watch the FC Pro Open Matchday 1 broadcast for at least 60 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC.",
-          "reward_raw": "5X 82+ Gold Players Pack / Fc Pro Live Team 1 Guarantee Pack",
-          "mode_raw": "Watch / FC Pro",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/||watch the fc pro open matchday 1 broadcast for at least 60 minutes. broadcast will go live on november 30 at 18:00 utc until 22:00 utc.||matchday 1"
-        },
-        {
-          "order": 4,
-          "name_raw": "Matchday 1",
-          "text_raw": "Watch the FC Pro Open Matchday 1 broadcast for at least 15 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC.",
-          "reward_raw": "Fc Pro Live Team 1 Guarantee Pack / 5X 82+ Gold Players Pack",
-          "mode_raw": "Watch / FC Pro",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/||watch the fc pro open matchday 1 broadcast for at least 15 minutes. broadcast will go live on november 30 at 18:00 utc until 22:00 utc.||matchday 1"
         }
       ]
     },
@@ -766,7 +713,7 @@
       "mission_group_name": "Ultimate Weekly Play Completionist - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/208-ultimate-weekly-play-completionist/",
-      "campaign_expires": "Expires in 4 days",
+      "campaign_expires": "Expires in 3 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -869,7 +816,7 @@
       "mission_group_name": "HOF Unleashed Gallery - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/199-hof-unleashed-gallery/",
-      "campaign_expires": "Expires in 4 days",
+      "campaign_expires": "Expires in 3 days",
       "campaign_deadline_kst": "12/12 02:00",
       "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
@@ -1821,6 +1768,10 @@
     }
   ],
   "errors": [
+    {
+      "URL": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/",
+      "Error": "RuntimeError: Expired page skipped"
+    },
     {
       "URL": "https://www.fut.gg/objectives/milestones/47-transfer-market-milestone/",
       "Error": "No objective text extracted"
