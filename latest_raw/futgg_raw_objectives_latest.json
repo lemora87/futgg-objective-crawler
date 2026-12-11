@@ -1,22 +1,204 @@
 {
   "manifest": {
-    "Generated_At_KST": "2026-12-09 11:18:00",
-    "Deadline_Base_KST": "2026-12-09 02:00:00",
-    "Mission_Group_Count": 29,
-    "Objective_Row_Count": 111,
-    "New_Objective_Count": 111,
-    "Error_Count": 3,
+    "Generated_At_KST": "2026-12-11 17:21:38",
+    "Deadline_Base_KST": "2026-12-11 02:00:00",
+    "Mission_Group_Count": 30,
+    "Objective_Row_Count": 114,
+    "New_Objective_Count": 114,
+    "Error_Count": 2,
     "Purpose": "RAW collection only. Do not trust this file as parsed mission guide; upload it to ChatGPT/manual review for route optimization."
   },
   "missions": [
     {
       "group_id": "G001",
+      "mission_group_name": "Red Devils Resurgence - EA SPORTS FC 27 Objectives",
+      "objective_type": "Seasonal",
+      "url": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
+      "is_new_group": "Yes",
+      "new_objective_count": 3,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Relentless Flair",
+          "text_raw": "Score 5 goals in the PL Barclaysmen Live Event with a player from Portugal.",
+          "reward_raw": "",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/||score 5 goals in the pl barclaysmen live event with a player from portugal.||relentless flair"
+        },
+        {
+          "order": 2,
+          "name_raw": "Midfield Maestro",
+          "text_raw": "Assist 3 goals in the PL Barclaysmen Live Event with a player from England.",
+          "reward_raw": "",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/||assist 3 goals in the pl barclaysmen live event with a player from england.||midfield maestro"
+        },
+        {
+          "order": 3,
+          "name_raw": "Red Dominance",
+          "text_raw": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Manchester United player in your starting 11.",
+          "reward_raw": "",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/||play 10 matches in the pl barclaysmen live event with min. 1 men’s manchester united player in your starting 11.||red dominance"
+        }
+      ]
+    },
+    {
+      "group_id": "G002",
+      "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
+      "objective_type": "Seasonal",
+      "url": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/",
+      "campaign_expires": "Expires in 6 days",
+      "campaign_deadline_kst": "12/17 02:00",
+      "campaign_deadline_iso": "2026-12-17T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 3,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Score 10",
+          "text_raw": "Score 10 goals in any FUT game mode using a player from Manchester United (Premier League).",
+          "reward_raw": "500 SP / 50 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||score 10 goals in any fut game mode using a player from manchester united (premier league).||score 10"
+        },
+        {
+          "order": 2,
+          "name_raw": "Win 10",
+          "text_raw": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
+          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market.",
+          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
+          "difficulty_raw": "Min. Semi-Pro",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||win 10 matches in squad battles on min. semi-pro difficulty (or rivals/champions/live events/rush).||win 10"
+        },
+        {
+          "order": 3,
+          "name_raw": "Play 10",
+          "text_raw": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
+          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market. / List 10 player items in the Transfer Market.",
+          "mode_raw": "Squad Battles / Rivals / Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||play 10 matches in squad battles on any difficulty (or rush/rivals).||play 10"
+        }
+      ]
+    },
+    {
+      "group_id": "G003",
+      "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
+      "objective_type": "Seasonal",
+      "url": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
+      "campaign_expires": "Expires in 6 days",
+      "campaign_deadline_kst": "12/17 02:00",
+      "campaign_deadline_iso": "2026-12-17T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 1,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Scoring Success",
+          "text_raw": "Score 2 goals in any FUT game mode.",
+          "reward_raw": "10 SP",
+          "mode_raw": "",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/||score 2 goals in any fut game mode.||scoring success"
+        }
+      ]
+    },
+    {
+      "group_id": "G004",
+      "mission_group_name": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
+      "objective_type": "Seasonal",
+      "url": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
+      "campaign_expires": "Expires in 6 days",
+      "campaign_deadline_kst": "12/17 02:00",
+      "campaign_deadline_iso": "2026-12-17T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 6,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
+          "text_raw": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
+          "reward_raw": "",
+          "mode_raw": "Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/||complete rush bonuses alongside your teammates to earn rush points and pack rewards! all rewards are untradeable.||weekly rush points - ea sports fc 27 objectives"
+        },
+        {
+          "order": 2,
+          "name_raw": "35,000 Rush Points",
+          "text_raw": "Earn 35,000 points by completing bonuses in Rush.",
+          "reward_raw": "",
+          "mode_raw": "Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/||earn 35,000 points by completing bonuses in rush.||35,000 rush points"
+        },
+        {
+          "order": 3,
+          "name_raw": "25,000 Rush Points",
+          "text_raw": "Earn 25,000 points by completing bonuses in Rush.",
+          "reward_raw": "",
+          "mode_raw": "Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/||earn 25,000 points by completing bonuses in rush.||25,000 rush points"
+        },
+        {
+          "order": 4,
+          "name_raw": "20,000 Rush Points",
+          "text_raw": "Earn 20,000 points by completing bonuses in Rush.",
+          "reward_raw": "",
+          "mode_raw": "Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/||earn 20,000 points by completing bonuses in rush.||20,000 rush points"
+        },
+        {
+          "order": 5,
+          "name_raw": "10,000 Rush Points",
+          "text_raw": "Earn 10,000 points by completing bonuses in Rush.",
+          "reward_raw": "",
+          "mode_raw": "Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/||earn 10,000 points by completing bonuses in rush.||10,000 rush points"
+        },
+        {
+          "order": 6,
+          "name_raw": "2,500 Rush Points",
+          "text_raw": "Earn 2,500 points by completing bonuses in Rush.",
+          "reward_raw": "",
+          "mode_raw": "Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/||earn 2,500 points by completing bonuses in rush.||2,500 rush points"
+        }
+      ]
+    },
+    {
+      "group_id": "G005",
       "mission_group_name": "Premier League Showcase - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
-      "campaign_expires": "Expires in 4 days",
-      "campaign_deadline_kst": "12/13 02:00",
-      "campaign_deadline_iso": "2026-12-13T02:00+09:00",
+      "campaign_expires": "Expires in 1 day",
+      "campaign_deadline_kst": "12/12 02:00",
+      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
       "is_new_group": "Yes",
       "new_objective_count": 5,
       "objectives": [
@@ -73,7 +255,7 @@
       ]
     },
     {
-      "group_id": "G002",
+      "group_id": "G006",
       "mission_group_name": "Play 3 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/273-play-3/",
@@ -96,13 +278,13 @@
       ]
     },
     {
-      "group_id": "G003",
+      "group_id": "G007",
       "mission_group_name": "Ultimate Gauntlet 5 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/247-ultimate-gauntlet-5/",
-      "campaign_expires": "Expires in 3 days",
-      "campaign_deadline_kst": "12/12 02:00",
-      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
+      "campaign_expires": "Expires in 10 hours",
+      "campaign_deadline_kst": "12/11 12:00",
+      "campaign_deadline_iso": "2026-12-11T12:00+09:00",
       "is_new_group": "Yes",
       "new_objective_count": 9,
       "objectives": [
@@ -199,13 +381,13 @@
       ]
     },
     {
-      "group_id": "G004",
+      "group_id": "G008",
       "mission_group_name": "Ultimate Weekly Play Objective Week 4 - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/203-ultimate-weekly-play-objective-week-4/",
-      "campaign_expires": "Expires in 3 days",
-      "campaign_deadline_kst": "12/12 02:00",
-      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
+      "campaign_expires": "Expires in 10 hours",
+      "campaign_deadline_kst": "12/11 12:00",
+      "campaign_deadline_iso": "2026-12-11T12:00+09:00",
       "is_new_group": "Yes",
       "new_objective_count": 2,
       "objectives": [
@@ -232,13 +414,13 @@
       ]
     },
     {
-      "group_id": "G005",
+      "group_id": "G009",
       "mission_group_name": "Daily Fixings - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/269-daily-fixings/",
-      "campaign_expires": "Expires in 2 days",
-      "campaign_deadline_kst": "12/11 02:00",
-      "campaign_deadline_iso": "2026-12-11T02:00+09:00",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
       "is_new_group": "Yes",
       "new_objective_count": 4,
       "objectives": [
@@ -285,146 +467,30 @@
       ]
     },
     {
-      "group_id": "G006",
-      "mission_group_name": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
-      "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/",
-      "campaign_expires": "Expires in 2 days",
-      "campaign_deadline_kst": "12/11 02:00",
-      "campaign_deadline_iso": "2026-12-11T02:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 6,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
-          "text_raw": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
-          "reward_raw": "",
-          "mode_raw": "Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/||complete rush bonuses alongside your teammates to earn rush points and pack rewards! all rewards are untradeable.||weekly rush points - ea sports fc 27 objectives"
-        },
-        {
-          "order": 2,
-          "name_raw": "35,000 Rush Points",
-          "text_raw": "Earn 35,000 points by completing bonuses in Rush.",
-          "reward_raw": "",
-          "mode_raw": "Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/||earn 35,000 points by completing bonuses in rush.||35,000 rush points"
-        },
-        {
-          "order": 3,
-          "name_raw": "25,000 Rush Points",
-          "text_raw": "Earn 25,000 points by completing bonuses in Rush.",
-          "reward_raw": "",
-          "mode_raw": "Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/||earn 25,000 points by completing bonuses in rush.||25,000 rush points"
-        },
-        {
-          "order": 4,
-          "name_raw": "20,000 Rush Points",
-          "text_raw": "Earn 20,000 points by completing bonuses in Rush.",
-          "reward_raw": "",
-          "mode_raw": "Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/||earn 20,000 points by completing bonuses in rush.||20,000 rush points"
-        },
-        {
-          "order": 5,
-          "name_raw": "10,000 Rush Points",
-          "text_raw": "Earn 10,000 points by completing bonuses in Rush.",
-          "reward_raw": "",
-          "mode_raw": "Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/||earn 10,000 points by completing bonuses in rush.||10,000 rush points"
-        },
-        {
-          "order": 6,
-          "name_raw": "2,500 Rush Points",
-          "text_raw": "Earn 2,500 points by completing bonuses in Rush.",
-          "reward_raw": "",
-          "mode_raw": "Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/||earn 2,500 points by completing bonuses in rush.||2,500 rush points"
-        }
-      ]
-    },
-    {
-      "group_id": "G007",
-      "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
-      "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/",
-      "campaign_expires": "Expires in 2 days",
-      "campaign_deadline_kst": "12/11 02:00",
-      "campaign_deadline_iso": "2026-12-11T02:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 3,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Score 10",
-          "text_raw": "Score 10 goals in any FUT game mode using a player from Manchester United (Premier League).",
-          "reward_raw": "500 SP / 50 SP",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/||score 10 goals in any fut game mode using a player from manchester united (premier league).||score 10"
-        },
-        {
-          "order": 2,
-          "name_raw": "Win 10",
-          "text_raw": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
-          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market.",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/||win 10 matches in squad battles on min. semi-pro difficulty (or rivals/champions/live events/rush).||win 10"
-        },
-        {
-          "order": 3,
-          "name_raw": "Play 10",
-          "text_raw": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
-          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market. / List 10 player items in the Transfer Market.",
-          "mode_raw": "Squad Battles / Rivals / Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/||play 10 matches in squad battles on any difficulty (or rush/rivals).||play 10"
-        }
-      ]
-    },
-    {
-      "group_id": "G008",
-      "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
-      "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/",
-      "campaign_expires": "Expires in 2 days",
-      "campaign_deadline_kst": "12/11 02:00",
-      "campaign_deadline_iso": "2026-12-11T02:00+09:00",
+      "group_id": "G010",
+      "mission_group_name": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
+      "objective_type": "Campaign",
+      "url": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
+      "campaign_expires": "Expires in 1 month",
+      "campaign_deadline_kst": "",
+      "campaign_deadline_iso": "",
       "is_new_group": "Yes",
       "new_objective_count": 1,
       "objectives": [
         {
           "order": 1,
-          "name_raw": "Scoring Success",
-          "text_raw": "Score 2 goals in any FUT game mode.",
-          "reward_raw": "10 SP",
-          "mode_raw": "",
+          "name_raw": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
+          "text_raw": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
+          "reward_raw": "",
+          "mode_raw": "Live Events / PL Barclaysmen Live Event",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/||score 2 goals in any fut game mode.||scoring success"
+          "objective_key": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/||earn points in the pl barclaysmen live event. the higher you rank, the better your reward will be when the objective group ends on january 14th! all rewards are untradable.||season 3 pl barclaysmen tiered objective - ea sports fc 27 objectives"
         }
       ]
     },
     {
-      "group_id": "G009",
+      "group_id": "G011",
       "mission_group_name": "Welcome to Premier League Barclaysmen - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
@@ -457,7 +523,7 @@
       ]
     },
     {
-      "group_id": "G010",
+      "group_id": "G012",
       "mission_group_name": "London Blues - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
@@ -500,36 +566,13 @@
       ]
     },
     {
-      "group_id": "G011",
-      "mission_group_name": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
-      "campaign_expires": "Expires in 1 month",
-      "campaign_deadline_kst": "",
-      "campaign_deadline_iso": "",
-      "is_new_group": "Yes",
-      "new_objective_count": 1,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Season 3 PL Barclaysmen Tiered Objective - EA SPORTS FC 27 Objectives",
-          "text_raw": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
-          "reward_raw": "",
-          "mode_raw": "Live Events / PL Barclaysmen Live Event",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/||earn points in the pl barclaysmen live event. the higher you rank, the better your reward will be when the objective group ends on january 14th! all rewards are untradable.||season 3 pl barclaysmen tiered objective - ea sports fc 27 objectives"
-        }
-      ]
-    },
-    {
-      "group_id": "G012",
+      "group_id": "G013",
       "mission_group_name": "Premier League Barclaysmen Era Home Kit - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
-      "campaign_expires": "Expires in 23 days",
-      "campaign_deadline_kst": "1/1 02:00",
-      "campaign_deadline_iso": "2027-01-01T02:00+09:00",
+      "campaign_expires": "Expires in 20 days",
+      "campaign_deadline_kst": "12/31 02:00",
+      "campaign_deadline_iso": "2026-12-31T02:00+09:00",
       "is_new_group": "Yes",
       "new_objective_count": 1,
       "objectives": [
@@ -713,9 +756,9 @@
       "mission_group_name": "Ultimate Weekly Play Completionist - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/208-ultimate-weekly-play-completionist/",
-      "campaign_expires": "Expires in 3 days",
-      "campaign_deadline_kst": "12/12 02:00",
-      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
+      "campaign_expires": "Expires in 10 hours",
+      "campaign_deadline_kst": "12/11 12:00",
+      "campaign_deadline_iso": "2026-12-11T12:00+09:00",
       "is_new_group": "Yes",
       "new_objective_count": 9,
       "objectives": [
@@ -816,9 +859,9 @@
       "mission_group_name": "HOF Unleashed Gallery - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/199-hof-unleashed-gallery/",
-      "campaign_expires": "Expires in 3 days",
-      "campaign_deadline_kst": "12/12 02:00",
-      "campaign_deadline_iso": "2026-12-12T02:00+09:00",
+      "campaign_expires": "Expires in 10 hours",
+      "campaign_deadline_kst": "12/11 12:00",
+      "campaign_deadline_iso": "2026-12-11T12:00+09:00",
       "is_new_group": "Yes",
       "new_objective_count": 6,
       "objectives": [
@@ -1497,10 +1540,46 @@
   ],
   "collected_urls": [
     {
+      "URL": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "NEW Red Devils Resurgence Relive Manchester United's iconic resurgence and earn exclusive rewards! All rewards are untreadable. 7 Rio Ferdinand (Loan) 300 PL Barclaysmen Tokens",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "NEW Weekly Objectives Complete Weekly Objectives to earn SP! 250 SP",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "NEW Daily Objectives Play, complete and earn SP from daily objective every 24 hours! 10 SP",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "NEW Weekly Rush Points Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable. 100 PL Barclaysmen Tokens",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
       "URL": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Premier League Showcase Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable. PL Barclaysmen Premium Badge 150 PL Barclaysmen Tokens",
+      "Parent_Text": "Premier League Showcase Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable. PL Barclaysmen Premium Badge 150 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1542,28 +1621,10 @@
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/seasonal/218-weekly-rush-points/",
-      "Objective_Type": "Seasonal",
+      "URL": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
+      "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "Weekly Rush Points Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable. 100 PL Barclaysmen Tokens",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/seasonal/227-weekly-objectives/",
-      "Objective_Type": "Seasonal",
-      "Link_Text": "",
-      "Parent_Text": "Weekly Objectives Complete Weekly Objectives to earn SP! 250 SP",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/seasonal/220-daily-objectives/",
-      "Objective_Type": "Seasonal",
-      "Link_Text": "",
-      "Parent_Text": "Daily Objectives Play, complete and earn SP from daily objective every 24 hours! 10 SP",
+      "Parent_Text": "Season 3 PL Barclaysmen Tiered Objective Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1587,28 +1648,10 @@
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
-      "Objective_Type": "Campaign",
-      "Link_Text": "",
-      "Parent_Text": "Season 3 PL Barclaysmen Tiered Objective Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
       "URL": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
       "Parent_Text": "Premier League Barclaysmen Era Home Kit Complete this objective to earn the Premier League Barclaysmen Era Home Kit! All rewards are untradeable. Premier League Barclaysmen Era",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/",
-      "Objective_Type": "FC Pro",
-      "Link_Text": "",
-      "Parent_Text": "FC Pro Open Matchday 1&2 Join in on the action of the FC Pro Open Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable. 3X 84+ Gold Players Pack",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1768,10 +1811,6 @@
     }
   ],
   "errors": [
-    {
-      "URL": "https://www.fut.gg/objectives/fc-pro/206-fc-pro-open-matchday-1-2/",
-      "Error": "RuntimeError: Expired page skipped"
-    },
     {
       "URL": "https://www.fut.gg/objectives/milestones/47-transfer-market-milestone/",
       "Error": "No objective text extracted"
