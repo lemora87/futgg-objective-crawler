@@ -1,20 +1,73 @@
 {
   "manifest": {
-    "Generated_At_KST": "2026-12-12 17:36:39",
-    "Deadline_Base_KST": "2026-12-12 02:00:00",
+    "Generated_At_KST": "2026-12-13 15:45:59",
+    "Deadline_Base_KST": "2026-12-13 02:00:00",
     "Mission_Group_Count": 33,
-    "Objective_Row_Count": 119,
-    "New_Objective_Count": 119,
+    "Objective_Row_Count": 118,
+    "New_Objective_Count": 118,
     "Error_Count": 2,
     "Purpose": "RAW collection only. Do not trust this file as parsed mission guide; upload it to ChatGPT/manual review for route optimization."
   },
   "missions": [
     {
       "group_id": "G001",
+      "mission_group_name": "FC Pro Open: Matchday 5 & 6 - EA SPORTS FC 27 Objectives",
+      "objective_type": "FC Pro",
+      "url": "https://www.fut.gg/objectives/fc-pro/293-fc-pro-open-matchday-5-6/",
+      "campaign_expires": "Expires in 15 days",
+      "campaign_deadline_kst": "12/28 02:00",
+      "campaign_deadline_iso": "2026-12-28T02:00+09:00",
+      "is_new_group": "Yes",
+      "new_objective_count": 4,
+      "objectives": [
+        {
+          "order": 1,
+          "name_raw": "Matchday 6",
+          "text_raw": "Watch the FC Pro Open Matchday 6 broadcast for at least 60 minutes. Broadcast will go live on December 21 at 18:00 UTC until 22:00 UTC.",
+          "reward_raw": "2x 5x 82+ Gold Players Pack / 1x FC Pro Live Team 2 Guarantee Pack / 1x 3x 84+ Gold Players Pack / Fc Pro Live Team 3 Guarantee Pack",
+          "mode_raw": "Watch / FC Pro",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/fc-pro/293-fc-pro-open-matchday-5-6/||watch the fc pro open matchday 6 broadcast for at least 60 minutes. broadcast will go live on december 21 at 18:00 utc until 22:00 utc.||matchday 6"
+        },
+        {
+          "order": 2,
+          "name_raw": "Matchday 6",
+          "text_raw": "Watch the FC Pro Open Matchday 6 broadcast for at least 15 minutes. Broadcast will go live on December 21 at 18:00 UTC until 22:00 UTC.",
+          "reward_raw": "Fc Pro Live Team 3 Guarantee Pack / 5X 82+ Gold Players Pack / Fc Pro Live Team 2 Guarantee Pack",
+          "mode_raw": "Watch / FC Pro",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/fc-pro/293-fc-pro-open-matchday-5-6/||watch the fc pro open matchday 6 broadcast for at least 15 minutes. broadcast will go live on december 21 at 18:00 utc until 22:00 utc.||matchday 6"
+        },
+        {
+          "order": 3,
+          "name_raw": "Matchday 5",
+          "text_raw": "Watch the FC Pro Open Matchday 5 broadcast for at least 60 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC.",
+          "reward_raw": "5X 82+ Gold Players Pack / Fc Pro Live Team 2 Guarantee Pack",
+          "mode_raw": "Watch / FC Pro",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/fc-pro/293-fc-pro-open-matchday-5-6/||watch the fc pro open matchday 5 broadcast for at least 60 minutes. broadcast will go live on december 14 at 18:00 utc until 22:00 utc.||matchday 5"
+        },
+        {
+          "order": 4,
+          "name_raw": "Matchday 5",
+          "text_raw": "Watch the FC Pro Open Matchday 5 broadcast for at least 15 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC.",
+          "reward_raw": "Fc Pro Live Team 2 Guarantee Pack / 5X 82+ Gold Players Pack",
+          "mode_raw": "Watch / FC Pro",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/fc-pro/293-fc-pro-open-matchday-5-6/||watch the fc pro open matchday 5 broadcast for at least 15 minutes. broadcast will go live on december 14 at 18:00 utc until 22:00 utc.||matchday 5"
+        }
+      ]
+    },
+    {
+      "group_id": "G002",
       "mission_group_name": "Liga BBVA MX - Homegrown - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/295-liga-bbva-mx-homegrown/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/18 02:00",
       "campaign_deadline_iso": "2026-12-18T02:00+09:00",
       "is_new_group": "Yes",
@@ -63,11 +116,11 @@
       ]
     },
     {
-      "group_id": "G002",
+      "group_id": "G003",
       "mission_group_name": "UEFA eEuros - EA SPORTS FC 27 Objectives",
       "objective_type": "FC Pro",
       "url": "https://www.fut.gg/objectives/fc-pro/288-uefa-eeuros/",
-      "campaign_expires": "Expires in 7 days",
+      "campaign_expires": "Expires in 6 days",
       "campaign_deadline_kst": "12/19 02:00",
       "campaign_deadline_iso": "2026-12-19T02:00+09:00",
       "is_new_group": "Yes",
@@ -116,11 +169,11 @@
       ]
     },
     {
-      "group_id": "G003",
+      "group_id": "G004",
       "mission_group_name": "FC Pro Open Cup 2 - EA SPORTS FC 27 Objectives",
       "objective_type": "FC Pro",
       "url": "https://www.fut.gg/objectives/fc-pro/251-fc-pro-open-cup-2/",
-      "campaign_expires": "Expires in 11 days",
+      "campaign_expires": "Expires in 10 days",
       "campaign_deadline_kst": "12/23 02:00",
       "campaign_deadline_iso": "2026-12-23T02:00+09:00",
       "is_new_group": "Yes",
@@ -139,11 +192,11 @@
       ]
     },
     {
-      "group_id": "G004",
+      "group_id": "G005",
       "mission_group_name": "Liga BBVA MX - Global Stage - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/297-liga-bbva-mx-global-stage/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/18 02:00",
       "campaign_deadline_iso": "2026-12-18T02:00+09:00",
       "is_new_group": "Yes",
@@ -212,11 +265,11 @@
       ]
     },
     {
-      "group_id": "G005",
+      "group_id": "G006",
       "mission_group_name": "Rivals Across Europe Objective - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/283-rivals-across-europe-objective/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/18 02:00",
       "campaign_deadline_iso": "2026-12-18T02:00+09:00",
       "is_new_group": "Yes",
@@ -315,11 +368,11 @@
       ]
     },
     {
-      "group_id": "G006",
+      "group_id": "G007",
       "mission_group_name": "Festive Knockout Bonus Obj - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/279-festive-knockout-bonus-obj/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/18 02:00",
       "campaign_deadline_iso": "2026-12-18T02:00+09:00",
       "is_new_group": "Yes",
@@ -338,11 +391,11 @@
       ]
     },
     {
-      "group_id": "G007",
+      "group_id": "G008",
       "mission_group_name": "Festive Knockout - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/271-festive-knockout/",
-      "campaign_expires": "Expires in 6 days",
+      "campaign_expires": "Expires in 5 days",
       "campaign_deadline_kst": "12/18 02:00",
       "campaign_deadline_iso": "2026-12-18T02:00+09:00",
       "is_new_group": "Yes",
@@ -411,34 +464,54 @@
       ]
     },
     {
-      "group_id": "G008",
-      "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
+      "group_id": "G009",
+      "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
-      "campaign_expires": "Expires in 5 days",
+      "url": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/",
+      "campaign_expires": "Expires in 4 days",
       "campaign_deadline_kst": "12/17 02:00",
       "campaign_deadline_iso": "2026-12-17T02:00+09:00",
       "is_new_group": "Yes",
-      "new_objective_count": 1,
+      "new_objective_count": 3,
       "objectives": [
         {
           "order": 1,
-          "name_raw": "Scoring Success",
-          "text_raw": "Score 2 goals in any FUT game mode.",
-          "reward_raw": "10 SP",
+          "name_raw": "Score 10",
+          "text_raw": "Score 10 goals in any FUT game mode using a player from Manchester United (Premier League).",
+          "reward_raw": "500 SP / 50 SP",
           "mode_raw": "",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/||score 2 goals in any fut game mode.||scoring success"
+          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||score 10 goals in any fut game mode using a player from manchester united (premier league).||score 10"
+        },
+        {
+          "order": 2,
+          "name_raw": "Win 10",
+          "text_raw": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
+          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market.",
+          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
+          "difficulty_raw": "Min. Semi-Pro",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||win 10 matches in squad battles on min. semi-pro difficulty (or rivals/champions/live events/rush).||win 10"
+        },
+        {
+          "order": 3,
+          "name_raw": "Play 10",
+          "text_raw": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
+          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market. / List 10 player items in the Transfer Market.",
+          "mode_raw": "Squad Battles / Rivals / Rush",
+          "difficulty_raw": "",
+          "is_new": "Yes",
+          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||play 10 matches in squad battles on any difficulty (or rush/rivals).||play 10"
         }
       ]
     },
     {
-      "group_id": "G009",
+      "group_id": "G010",
       "mission_group_name": "Weekly Rush Points - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
-      "campaign_expires": "Expires in 5 days",
+      "campaign_expires": "Expires in 4 days",
       "campaign_deadline_kst": "12/17 02:00",
       "campaign_deadline_iso": "2026-12-17T02:00+09:00",
       "is_new_group": "Yes",
@@ -507,50 +580,30 @@
       ]
     },
     {
-      "group_id": "G010",
-      "mission_group_name": "Weekly Objectives - EA SPORTS FC 27 Objectives",
+      "group_id": "G011",
+      "mission_group_name": "Daily Objectives - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
-      "url": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/",
-      "campaign_expires": "Expires in 5 days",
+      "url": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
+      "campaign_expires": "Expires in 4 days",
       "campaign_deadline_kst": "12/17 02:00",
       "campaign_deadline_iso": "2026-12-17T02:00+09:00",
       "is_new_group": "Yes",
-      "new_objective_count": 3,
+      "new_objective_count": 1,
       "objectives": [
         {
           "order": 1,
-          "name_raw": "Score 10",
-          "text_raw": "Score 10 goals in any FUT game mode using a player from Manchester United (Premier League).",
-          "reward_raw": "500 SP / 50 SP",
+          "name_raw": "Scoring Success",
+          "text_raw": "Score 2 goals in any FUT game mode.",
+          "reward_raw": "10 SP",
           "mode_raw": "",
           "difficulty_raw": "",
           "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||score 10 goals in any fut game mode using a player from manchester united (premier league).||score 10"
-        },
-        {
-          "order": 2,
-          "name_raw": "Win 10",
-          "text_raw": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
-          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market.",
-          "mode_raw": "Squad Battles / Rivals / Champions / Live Events / Rush",
-          "difficulty_raw": "Min. Semi-Pro",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||win 10 matches in squad battles on min. semi-pro difficulty (or rivals/champions/live events/rush).||win 10"
-        },
-        {
-          "order": 3,
-          "name_raw": "Play 10",
-          "text_raw": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
-          "reward_raw": "50 SP / Buy 10 Player Items using Buy Now in the Transfer Market. / List 10 player items in the Transfer Market.",
-          "mode_raw": "Squad Battles / Rivals / Rush",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/||play 10 matches in squad battles on any difficulty (or rush/rivals).||play 10"
+          "objective_key": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/||score 2 goals in any fut game mode.||scoring success"
         }
       ]
     },
     {
-      "group_id": "G011",
+      "group_id": "G012",
       "mission_group_name": "Red Devils Resurgence - EA SPORTS FC 27 Objectives",
       "objective_type": "Seasonal",
       "url": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/",
@@ -589,69 +642,6 @@
           "difficulty_raw": "",
           "is_new": "Yes",
           "objective_key": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/||play 10 matches in the pl barclaysmen live event with min. 1 men’s manchester united player in your starting 11.||red dominance"
-        }
-      ]
-    },
-    {
-      "group_id": "G012",
-      "mission_group_name": "Premier League Showcase - EA SPORTS FC 27 Objectives",
-      "objective_type": "Campaign",
-      "url": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
-      "campaign_expires": "Expires in 9 hours",
-      "campaign_deadline_kst": "12/12 11:00",
-      "campaign_deadline_iso": "2026-12-12T11:00+09:00",
-      "is_new_group": "Yes",
-      "new_objective_count": 5,
-      "objectives": [
-        {
-          "order": 1,
-          "name_raw": "Win 8",
-          "text_raw": "Win 8 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
-          "reward_raw": "250 SP / 50 SP",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||win 8 matches in any fut game mode while having min. 7 pl players in your starting 11.||win 8"
-        },
-        {
-          "order": 2,
-          "name_raw": "Play 15",
-          "text_raw": "Play 15 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
-          "reward_raw": "50 SP",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||play 15 matches in any fut game mode while having min. 7 pl players in your starting 11.||play 15"
-        },
-        {
-          "order": 3,
-          "name_raw": "Premier 10",
-          "text_raw": "Score at least 1 goal per match using PL players in 10 separate matches in any Football Ultimate Team game mode.",
-          "reward_raw": "50 SP",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||score at least 1 goal per match using pl players in 10 separate matches in any football ultimate team game mode.||premier 10"
-        },
-        {
-          "order": 4,
-          "name_raw": "Score 25",
-          "text_raw": "Score 25 goals using PL players in any Football Ultimate Team game mode.",
-          "reward_raw": "50 SP",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||score 25 goals using pl players in any football ultimate team game mode.||score 25"
-        },
-        {
-          "order": 5,
-          "name_raw": "Score 5",
-          "text_raw": "Score 5 goals using PL players in any Football Ultimate Team game mode.",
-          "reward_raw": "50 SP",
-          "mode_raw": "",
-          "difficulty_raw": "",
-          "is_new": "Yes",
-          "objective_key": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/||score 5 goals using pl players in any football ultimate team game mode.||score 5"
         }
       ]
     },
@@ -835,7 +825,7 @@
       "mission_group_name": "Premier League Barclaysmen Era Home Kit - EA SPORTS FC 27 Objectives",
       "objective_type": "Campaign",
       "url": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
-      "campaign_expires": "Expires in 19 days",
+      "campaign_expires": "Expires in 18 days",
       "campaign_deadline_kst": "12/31 02:00",
       "campaign_deadline_iso": "2026-12-31T02:00+09:00",
       "is_new_group": "Yes",
@@ -1629,10 +1619,19 @@
   ],
   "collected_urls": [
     {
+      "URL": "https://www.fut.gg/objectives/fc-pro/293-fc-pro-open-matchday-5-6/",
+      "Objective_Type": "FC Pro",
+      "Link_Text": "",
+      "Parent_Text": "NEW FC Pro Open: Matchday 5 & 6 Join in on the action of the FC Pro Open Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable. 3X 84+ Gold Players Pack",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
       "URL": "https://www.fut.gg/objectives/campaigns/295-liga-bbva-mx-homegrown/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Liga BBVA MX - Homegrown Bring the energy of the stadium to the pitch with Liga BBVA MX's finest. Complete all challenges to earn rewards. All rewards are untradeable. 1 Of 3 Liga Bbva Mx Player Pick Award",
+      "Parent_Text": "Liga BBVA MX - Homegrown Bring the energy of the stadium to the pitch with Liga BBVA MX's finest. Complete all challenges to earn rewards. All rewards are untradeable. 1 Of 3 Liga Bbva Mx Player Pick Award",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1641,7 +1640,7 @@
       "URL": "https://www.fut.gg/objectives/fc-pro/288-uefa-eeuros/",
       "Objective_Type": "FC Pro",
       "Link_Text": "",
-      "Parent_Text": "NEW UEFA eEuros Join in on the action of the eEuros Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable. 5X 83+ Gold Players Pack",
+      "Parent_Text": "UEFA eEuros Join in on the action of the eEuros Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable. 5X 83+ Gold Players Pack",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1650,7 +1649,7 @@
       "URL": "https://www.fut.gg/objectives/fc-pro/251-fc-pro-open-cup-2/",
       "Objective_Type": "FC Pro",
       "Link_Text": "",
-      "Parent_Text": "NEW FC Pro Open Cup 2 Show your skills in the FC Pro Open Cup 2 to complete the group and earn rewards. All rewards are untradeable. FC Pro Competitor Badge",
+      "Parent_Text": "FC Pro Open Cup 2 Show your skills in the FC Pro Open Cup 2 to complete the group and earn rewards. All rewards are untradeable. FC Pro Competitor Badge",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1659,7 +1658,7 @@
       "URL": "https://www.fut.gg/objectives/campaigns/297-liga-bbva-mx-global-stage/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Liga BBVA MX - Global Stage Showcase the best of Liga BBVA MX in every match. Complete any 5 of the following challenges to earn all rewards. All rewards are untradeable. Pentapichichi 15,000 Coins",
+      "Parent_Text": "Liga BBVA MX - Global Stage Showcase the best of Liga BBVA MX in every match. Complete any 5 of the following challenges to earn all rewards. All rewards are untradeable. Pentapichichi 15,000 Coins",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1668,7 +1667,7 @@
       "URL": "https://www.fut.gg/objectives/campaigns/283-rivals-across-europe-objective/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Rivals Across Europe Objective Complete these Rivals Across Europe objectives to earn rewards. All rewards are untradeable. Harry Wilson 100 PL Barclaysmen Tokens",
+      "Parent_Text": "Rivals Across Europe Objective Complete these Rivals Across Europe objectives to earn rewards. All rewards are untradeable. Harry Wilson 100 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1677,7 +1676,7 @@
       "URL": "https://www.fut.gg/objectives/campaigns/279-festive-knockout-bonus-obj/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Festive Knockout Bonus Obj Compete in the Festive Knockout Tournament to earn rewards! All rewards are untradeable. 3X 86+ Gold Players Pack",
+      "Parent_Text": "Festive Knockout Bonus Obj Compete in the Festive Knockout Tournament to earn rewards! All rewards are untradeable. 3X 86+ Gold Players Pack",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1686,25 +1685,7 @@
       "URL": "https://www.fut.gg/objectives/campaigns/271-festive-knockout/",
       "Objective_Type": "Campaign",
       "Link_Text": "",
-      "Parent_Text": "NEW Festive Knockout Complete challenges in the Festive Knockout Tournament to earn packs and exclusive rewards! All rewards are untradeable. Justin Kluivert",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
-      "Objective_Type": "Seasonal",
-      "Link_Text": "",
-      "Parent_Text": "Daily Objectives Play, complete and earn SP from daily objective every 24 hours! 10 SP",
-      "Campaign_Expires": "",
-      "Campaign_Deadline_KST": "",
-      "Campaign_Deadline_ISO": ""
-    },
-    {
-      "URL": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
-      "Objective_Type": "Seasonal",
-      "Link_Text": "",
-      "Parent_Text": "Weekly Rush Points Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable. 100 PL Barclaysmen Tokens",
+      "Parent_Text": "Festive Knockout Complete challenges in the Festive Knockout Tournament to earn packs and exclusive rewards! All rewards are untradeable. Justin Kluivert",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
@@ -1719,19 +1700,28 @@
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/",
+      "URL": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
       "Objective_Type": "Seasonal",
       "Link_Text": "",
-      "Parent_Text": "Red Devils Resurgence Relive Manchester United's iconic resurgence and earn exclusive rewards! All rewards are untreadable. 7 Rio Ferdinand (Loan) 300 PL Barclaysmen Tokens",
+      "Parent_Text": "Weekly Rush Points Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable. 100 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
     },
     {
-      "URL": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
-      "Objective_Type": "Campaign",
+      "URL": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
+      "Objective_Type": "Seasonal",
       "Link_Text": "",
-      "Parent_Text": "Premier League Showcase Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable. PL Barclaysmen Premium Badge 150 PL Barclaysmen Tokens",
+      "Parent_Text": "Daily Objectives Play, complete and earn SP from daily objective every 24 hours! 10 SP",
+      "Campaign_Expires": "",
+      "Campaign_Deadline_KST": "",
+      "Campaign_Deadline_ISO": ""
+    },
+    {
+      "URL": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/",
+      "Objective_Type": "Seasonal",
+      "Link_Text": "",
+      "Parent_Text": "Red Devils Resurgence Relive Manchester United's iconic resurgence and earn exclusive rewards! All rewards are untreadable. 7 Rio Ferdinand (Loan) 300 PL Barclaysmen Tokens",
       "Campaign_Expires": "",
       "Campaign_Deadline_KST": "",
       "Campaign_Deadline_ISO": ""
